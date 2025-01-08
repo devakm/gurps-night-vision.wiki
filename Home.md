@@ -2,6 +2,8 @@
 
 This module is a GURPS/GGA implementation of the **Night Vision** advantage, based on a [Warhammer](https://foundryvtt.com/packages/wfrp4e) module by **TheFirst05**, with permission.
 
+This mod requires [GURPS Game Aid (GGA) version 17.16+](https://foundryvtt.com/packages/gurps).
+
 It adds a visual interpretation of the **Night Vision** talent based on GURPS rules. 
 
 The effective dim illumination radius of all light sources is extended for a selected token with **Night Vision**. 
@@ -47,7 +49,7 @@ Adjust the multiplier lower to decrease the added range of lights for tokens who
 
 # Requirements
 
-Requires: Foundry VTT V12+ and GURPS Game Aid [GGA 17.16+](https://github.com/crnormand/gurps/tree/main)
+Requires: Foundry VTT V12+ and GURPS Game Aid [GGA 17.16+](https://foundryvtt.com/packages/gurps)
 
 # Author
 
