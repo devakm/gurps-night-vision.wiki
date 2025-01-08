@@ -63,7 +63,7 @@ If your players or an NPC has spell version of Night Vision, then you'll need th
 
 # How to Handle Dark Vision
 
-Dark Vision is much more straightforward than Night Vision. Since it lets you see in complete darkness, changing the Vision Range for that token makes sense. In fact, setting Vision Range to 1000 for this would make sense. Just be sure to also enable Darkvision as the Vision Mode since it does not let you see color without a light source. I'll add a macro for this later.
+Dark Vision is much more straightforward than Night Vision. Since it lets you see in complete darkness, changing the Vision Range for that token makes sense. In fact, setting Vision Range to 1000 or more for Dark Vision would make sense unless weather is interfering. Just be sure to also enable the Foundry built-in Darkvision as the Vision Mode since it does not let you see color without a light source. I'll add a macro for this later.
 
 
 
