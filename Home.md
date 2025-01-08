@@ -61,7 +61,9 @@ This mod is heavily based on the original work of **TheFirst05**, who kindly gra
 
 If your players or an NPC has spell version of Night Vision, then you'll need this macro to make it work visually like the advantage: [Night Vision spell macro](Night-Vision-Spell-macro)
 
+# How to Handle Dark Vision
 
+Dark Vision is much more straightforward than Night Vision. Since it lets you see in complete darkness, changing the Vision Range for that token makes sense. In fact, setting Vision Range to 1000 for this would make sense. Just be sure to also enable Darkvision as the Vision Mode since it does not let you see color without a light source. I'll add a macro for this later.
 
 
 
