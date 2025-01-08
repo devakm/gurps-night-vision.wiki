@@ -1,12 +1,12 @@
 # Night Vision for GURPS Game Aid (GGA)
 
-This module is a GGA implementation of the Night Vision advantage, based on a Warhammer mod by TheFirst05, with permission.
+This module is a GGA implementation of the **Night Vision** advantage, based on a Warhammer mod by **TheFirst05**, with permission.
 
-It adds a visual interpretation of the Night Vision talent based on GURPS rules. 
+It adds a visual interpretation of the **Night Vision** talent based on GURPS rules. 
 
-The effective dim illumination radius of all light sources is extended for a selected token with the Night Vision talent or trait. 
+The effective dim illumination radius of all light sources is extended for a selected token with **Night Vision**. 
 
-Night Vision does not let you see in complete darkness, it just makes light sources illuminate a larger area. 
+In GURPS, **Night Vision** does not let you see in complete darkness, it just makes light sources illuminate a larger area. 
 
 I recommend setting the token sight range to 1 grid unit, but feel free to use whatever you prefer. GURPS is all about playing the way you like to play.
 
