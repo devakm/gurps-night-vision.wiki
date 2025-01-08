@@ -47,7 +47,7 @@ Adjust the multiplier lower to decrease the added range of lights for tokens who
 
 ![image](https://github.com/user-attachments/assets/f763b2e3-21d8-4232-a5f4-41480e7bc035)
 
-Optionally, enable you can choose to also make it increase the bright radius of a light source.
+Optionally, enable Night Vision affects bright illumination. This increases the bright radius of light sources by 1/2 the dim multiplier.
 
 # Requirements
 
