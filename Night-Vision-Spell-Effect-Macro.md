@@ -1,5 +1,3 @@
-# Night Vision Spell Effect
-
 The Night Vision module works by checking the actor's Night Vision advantage level. This macro is a toggle switch that enables/disables the corresponding spell version of the advantage and then executes a separate macro called TokenRefresh for the player controlling that token.
 
 ```js
