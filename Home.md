@@ -31,13 +31,13 @@ Same scene viewed by a token who has Night Vision 3:
 ![NightVision_L3](https://github.com/user-attachments/assets/6acaae8f-9bfd-49a3-bf1c-440dfa92e80c)
 
 ## Details
-The inspiration for this module is that in **GURPS** RAW **Night Vision** has no effect in areas that are completely dark, but if there is even a small amount of light then Night Vision reduces the penalties by -1 per level. 
+The inspiration for this module is that in the **GURPS** rules, **Night Vision** has no effect in areas that are completely dark, but if there is even a small amount of light then Night Vision lets you see better depending on your Night Vision level. It reduces Vision penalties by -1 per level. 
 
 How would this work visually in a VTT like Foundry? 
 
 One typical solution is to just assign a vision range to the token, but even assigning a Vision Range based on **Night Vision** level felt awkward to me. It renders moot the practical difference between a **1-point** advantage like **Night Vision** and a **25-point** advantage like **Dark Vision**. 
 
-I wanted to see a difference between **Night Vision 3** and **Night Vision 9** represented visually in-game. Increasing the radius of light sources for tokens that have **Night Vision** seems like the only way to approximate it.
+I wanted to see a difference between **Night Vision 3** and **Night Vision 9** represented visually in-game. Increasing the radius of light sources for tokens that have **Night Vision** seems like the only way to approximate this.
 
 Note that light sources like torches or candles don't illuminate much area, so in a large open area of a map with no ambient light there will still be areas with complete darkness.
 
@@ -46,6 +46,8 @@ Note that light sources like torches or candles don't illuminate much area, so i
 Adjust the multiplier lower to decrease the added range of lights for tokens who have Night Vision, or higher to increase the range.
 
 ![image](https://github.com/user-attachments/assets/f763b2e3-21d8-4232-a5f4-41480e7bc035)
+
+Optionally, enable you can choose to also make it increase the bright radius of a light source.
 
 # Requirements
 
