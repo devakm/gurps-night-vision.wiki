@@ -1,4 +1,6 @@
-The Night Vision module works by checking the actor's Night Vision advantage level. This macro is a toggle switch that enables/disables the corresponding spell version.
+# Night Vision Spell
+
+The Night Vision module works by checking the actor's Night Vision advantage level. This macro is a toggle switch that enables/disables the corresponding spell version of the advantage and then executes a separate macro called TokenRefresh for the player controlling that token.
 
 ```js
 /* Usage: /:NightVisionSpell
@@ -36,3 +38,14 @@ await GURPS.executeOTF(refreshOtF);
 
 console.log(`---------------------- End NightVisionSpell ----------------------`);
 ```
+
+## TokenRefresh
+```js
+// force token deslect then reselect 
+let tokenId = _token.id;
+let token = canvas.tokens.get(tokenId); // Get the token object
+token.release();
+token.control();
+```
+
+Copy and paste the above scripts into macros in your game.
