@@ -53,11 +53,13 @@ Optionally, enable you can choose to also make it increase the bright radius of 
 
 Requires: Foundry VTT V12+ and GURPS Game Aid [GGA 17.16+](https://foundryvtt.com/packages/gurps)
 
-# Author
+# About the Author of the original module
 
 This mod is heavily based on the original work of **TheFirst05**, who kindly granted permission for this release. If you play [Warhammer](https://foundryvtt.com/packages/wfrp4e), check out his [Night Vision (WFRP4e)](https://foundryvtt.com/packages/wfrp4e-night-vision) module.
 
+# Night Vision spell macro
 
+If your players or an NPC has spell version of Night Vision, then you'll need this macro to make it work visually like the advantage: [Night Vision spell macro](Night-Vision-Spell-macro)
 
 
 
