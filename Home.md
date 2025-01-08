@@ -1,4 +1,4 @@
-#Night Vision for GURPS Game Aid (GGA)
+# Night Vision for GURPS Game Aid (GGA)
 
 This module is a GGA implementation of the Night Vision advantage, based on a Warhammer mod by TheFirst05, with permission.
 
