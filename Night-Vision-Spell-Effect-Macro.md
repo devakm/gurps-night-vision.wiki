@@ -1,5 +1,6 @@
 The Night Vision module works by checking the actor's Night Vision advantage level. This macro is a toggle switch that enables/disables the corresponding spell version of the advantage and then executes a separate macro called TokenRefresh for the player controlling that token.
 
+This macro will have no effect without [Night Vision GGA](https://foundryvtt.com/packages/gurps-night-vision) installed and enabled.
 ```js
 /* Usage: /:NightVisionSpell */
 
