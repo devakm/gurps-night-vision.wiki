@@ -39,7 +39,15 @@ I wanted to see a difference between **Night Vision 3** and **Night Vision 9** r
 
 Note that light sources like torches or candles don't illuminate much area, so in a large open area of a map with no ambient light there will still be areas with complete darkness.
 
-Requires: [GGA 17.16+](https://github.com/crnormand/gurps/tree/main)
+# Options
+
+Adjust the multiplier lower to decrease the added range of lights for tokens who have Night Vision, or higher to increase the range.
+
+![image](https://github.com/user-attachments/assets/f763b2e3-21d8-4232-a5f4-41480e7bc035)
+
+# Requirements
+
+Requires: Foundry VTT V12+ and GURPS Game Aid [GGA 17.16+](https://github.com/crnormand/gurps/tree/main)
 
 
 
