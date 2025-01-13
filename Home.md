@@ -43,7 +43,9 @@ Note that light sources like torches or candles don't illuminate much area, so i
 
 # Options
 
-Adjust the multiplier lower to decrease the added range of lights for tokens who have Night Vision, or higher to increase the range.
+Adjust the multiplier lower to decrease the added range of lights for tokens who have Night Vision, or higher to increase the range. 
+
+If you use 1-yd as the grid unit, then setting multiplier down to 1.4 to 1.5 works well. If using 3-ft as the grid unit, then setting multiplier to 2 or 3 works well.
 
 ![image](https://github.com/user-attachments/assets/f763b2e3-21d8-4232-a5f4-41480e7bc035)
 
