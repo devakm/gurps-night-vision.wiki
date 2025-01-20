@@ -14,6 +14,8 @@ I recommend setting the token Vision Range of all tokens whose vision is affecte
 
 ## Examples
 
+### Night Vision
+
 Normal human Foundry default sight in a dark area with no special vision talent:
 
 ![NormalVision1](https://github.com/user-attachments/assets/e20117e8-e082-492d-89aa-b0e0abad6254)
@@ -29,6 +31,24 @@ Same scene viewed by a token who has Night Vision 1 advantage:
 Same scene viewed by a token who has Night Vision 3:
 
 ![NightVision_L3](https://github.com/user-attachments/assets/6acaae8f-9bfd-49a3-bf1c-440dfa92e80c)
+
+### Dark Vision
+
+Normal human viewing a Darkness area:
+
+![image](https://github.com/user-attachments/assets/65d62f08-b694-4e67-bc8f-c6c15fd5ee0e)
+
+Dwarf with Night Vision 3 viewing the same Darkness area:
+
+![image](https://github.com/user-attachments/assets/bfaf5702-70f8-41c9-b323-741e02b7e0c6)
+
+Human with *Dark Vision* spell active viewing the same Darkness area:
+
+![image](https://github.com/user-attachments/assets/b0cc13a2-0f63-4926-8e4b-dd5a4a429718)
+
+Normal human, dwarf or elf with Night Vision within a Darkness area gets Blinded:
+
+![image](https://github.com/user-attachments/assets/6e8026ff-49b7-47fa-a405-f8db7f595b85)
 
 ## Details
 The inspiration for this module is that in the **GURPS** rules, **Night Vision** has no effect in areas that are completely dark, but if there is even a small amount of light then Night Vision lets you see better depending on your Night Vision level. It reduces Vision penalties by -1 per level. 
