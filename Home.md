@@ -61,7 +61,7 @@ This mod is heavily based on the original work of **TheFirst05**, who kindly gra
 
 # Night Vision spell macro
 
-If your players or an NPC has spell version of Night Vision, then you'll need this macro to make it work visually like the advantage: [Night Vision spell macro](Night-Vision-Spell-macro)
+If your players or an NPC has spell version of Night Vision, then you'll need this macro to make it work visually like the advantage: [Night Vision spell macro](https://github.com/devakm/gurps-night-vision/wiki/Night-Vision-Spell-Effect-Macro)
 
 # How to Handle Dark Vision
 
