@@ -87,7 +87,20 @@ If your players or an NPC has spell version of Night Vision, then you'll need th
 
 Dark Vision is much more straightforward than Night Vision. Since it lets you see in complete darkness, changing the Vision Range for that token makes sense. In fact, setting Vision Range to 1000 or more for Dark Vision would make sense unless weather is interfering. The Dark Vision advantage is automatically recognized in release 1.3.0 of this module. For the spell version of Night Vision, you'll need the macro to make it work visually like the advantage: [Dark Vision spell macro](https://github.com/devakm/gurps-night-vision/wiki/Night-Vision-Spell-Effect-Macro#dark-vision-spell-effect-macro)
 
+# Compendium Macros
+The spell macros are now included in a compendium so you don't have to copy and paste them from the wiki (above).
+The compendium is called **SpellEffects**. It contains two folders: **Player Macros** and **GM Macros**.
 
+The **Player Macros** are:
+- `/:CastNightVision`
+- `/:CastDarkVision`
+- `/:TokenRefresh`
+These let players cast the spells on a target and refresh tokens to see the effect.
+
+The **GM Macros** are:
+- `/:NightVisionSpell`
+- `/:DarkVisionSpell`
+These let the GM apply the spell effect to the selected token. The player spells whisper the GM to do this and provide a handy OtF command so it's easy to remember.
 
 
 
