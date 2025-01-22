@@ -108,6 +108,9 @@ The **GM Macros** are:
 
 These let the GM apply the spell effect to the selected token. The player spells whisper the GM to do this after a successful cast and provide a handy OtF command in the whisper message so it's easy for the GM to remember.
 
+For added convenience, use Token Action HUD Classic and add OtFs in the notes section of the appropriate spell on the character sheet in GCS or GCA. For example, adding this OtF to the Dark Vision spell notes:
+
+`["Dark Vision"/:CastDarkVision]`
 
 
 
