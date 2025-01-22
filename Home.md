@@ -81,11 +81,11 @@ This mod is heavily based on the original work of **TheFirst05**, who kindly gra
 
 # Night Vision spell macro
 
-If your players or an NPC has spell version of Night Vision, then you'll need this macro to make it work visually like the advantage: [Night Vision spell macro](https://github.com/devakm/gurps-night-vision/wiki/Night-Vision-Spell-Effect-Macro)
+If your players or an NPC has spell version of **Night Vision**, then you'll need this macro to make it work visually like the advantage: [Night Vision spell macro](https://github.com/devakm/gurps-night-vision/wiki/Night-Vision-Spell-Effect-Macro)
 
 # Dark Vision spell macro
 
-Dark Vision is much more straightforward than Night Vision. Since it lets you see in complete darkness, changing the Vision Range for that token makes sense. In fact, setting Vision Range to 1000 or more for Dark Vision would make sense unless weather is interfering. The Dark Vision advantage is automatically recognized in release 1.3.0 of this module. For the spell version of Night Vision, you'll need the macro to make it work visually like the advantage: [Dark Vision spell macro](https://github.com/devakm/gurps-night-vision/wiki/Night-Vision-Spell-Effect-Macro#dark-vision-spell-effect-macro)
+Dark Vision is much more straightforward than Night Vision in some ways. Since it lets you see in complete darkness, changing the Vision Range for that token makes sense. In fact, setting Vision Range to 1000 or more for Dark Vision would make sense unless weather is interfering. The Dark Vision advantage is automatically recognized in release 1.3.0 of this module. For the spell version of **Dark Vision**, you'll need the macro to make it work visually like the advantage: [Dark Vision spell macro](https://github.com/devakm/gurps-night-vision/wiki/Night-Vision-Spell-Effect-Macro#dark-vision-spell-effect-macro)
 
 # Compendium Macros
 The spell macros are now included in a compendium so you don't have to copy and paste them from the wiki (above).
