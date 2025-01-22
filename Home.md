@@ -112,6 +112,8 @@ For added convenience, use Token Action HUD Classic and add OtFs in the notes se
 
 `["Dark Vision"/:CastDarkVision]`
 
+These macros both invoke the TokenRefresh macro on all clients using the `/remote` command to ensure players see the effects.
+
 
 
 
