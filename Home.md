@@ -95,7 +95,12 @@ The **Player Macros** are:
 - `/:CastNightVision`
 - `/:CastDarkVision`
 - `/:TokenRefresh`
-These let players cast the spells on a target and refresh tokens to see the effect.
+
+These let players cast the spells on a target and refresh tokens to see the effect. The casting macros include sample animations from JB2A using the /anim command. feel free to replace them with preferred animations, or remove them by changing those lines of the setup to be empty, like:
+
+```js
+sanim = '';
+```
 
 The **GM Macros** are:
 - `/:NightVisionSpell`
