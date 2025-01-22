@@ -105,7 +105,8 @@ sanim = '';
 The **GM Macros** are:
 - `/:NightVisionSpell`
 - `/:DarkVisionSpell`
-These let the GM apply the spell effect to the selected token. The player spells whisper the GM to do this and provide a handy OtF command so it's easy to remember.
+
+These let the GM apply the spell effect to the selected token. The player spells whisper the GM to do this after a successful cast and provide a handy OtF command in the whisper message so it's easy for the GM to remember.
 
 
 
