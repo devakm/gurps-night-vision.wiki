@@ -105,7 +105,7 @@ console.log(`---------------------- End DarkVisionSpell ----------------------`)
 
 ## Blackout spell effect macro
 
-This macro is not strictly required, but in V12 it's not that simple to create a darkness effect on a token. It requires the Token Attacher module. Foundry V13 is supposed to solve this problem.
+This macro is not strictly required, but in V12 it's not that simple to create a darkness effect on a token. It requires the Token Attacher module. Foundry V13 is supposed to solve this problem by letting tokens emit darkness.
 
 ```js
 /* Usage: /:BlackoutEffect */
