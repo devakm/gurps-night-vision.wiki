@@ -96,7 +96,15 @@ The **Player Macros** are:
 - `/:CastDarkVision`
 - `/:TokenRefresh`
 
-These let players cast the spells on a target and refresh tokens to see the effect. The casting macros include sample animations from JB2A using the /anim command. feel free to replace them with preferred animations, or remove them by changing those lines of the setup to be empty, like:
+These let players cast the spells on a target and refresh tokens to see the effect. 
+
+For added convenience, use [Token Action HUD Classic](https://foundryvtt.com/packages/token-action-hud/) and add OtFs in the notes section of the appropriate spell on the character sheet in GCS or GCA. For example, adding this OtF to the Dark Vision spell notes:
+
+`["Dark Vision"/:CastDarkVision]`
+
+This will let you cast using the macro from the Spells menu rather than a macro bar.
+
+The casting macros include sample animations from JB2A using the /anim command. Feel free to replace them with preferred animations, or remove them by changing those lines of the macro setup to be empty, like:
 
 ```js
 sanim = '';
@@ -107,10 +115,6 @@ The **GM Macros** are:
 - `/:DarkVisionSpell`
 
 These let the GM apply the spell effect to the selected token. The player spells whisper the GM to do this after a successful cast and provide a handy OtF command in the whisper message so it's easy for the GM to remember.
-
-For added convenience, use Token Action HUD Classic and add OtFs in the notes section of the appropriate spell on the character sheet in GCS or GCA. For example, adding this OtF to the Dark Vision spell notes:
-
-`["Dark Vision"/:CastDarkVision]`
 
 These macros both invoke the TokenRefresh macro on all clients using the `/remote` command to ensure players see the effects.
 
