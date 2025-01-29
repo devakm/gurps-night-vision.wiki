@@ -38,7 +38,7 @@ console.log(`---------------------- End NightVisionSpell ----------------------`
 
 ## TokenRefresh
 ```js
-// force token deslect then reselect 
+// force token deselect then reselect 
 let tokenId = _token.id;
 let token = canvas.tokens.get(tokenId); // Get the token object
 token.release();
