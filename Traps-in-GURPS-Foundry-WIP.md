@@ -22,3 +22,4 @@ One approach I have used with some success is to link several hidden tiles toget
 
 `/:DetectTraps title="AxeTrap" dice=5d adds=2 type=cut armordiv=5 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! detectdif=-6 tag=AxeTrap02` 
 
+This is WIP: more coming...
