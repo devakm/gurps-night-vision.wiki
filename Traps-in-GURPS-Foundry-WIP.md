@@ -14,7 +14,7 @@ One approach I have used with some success is to link several hidden tiles toget
 -   Divisor - Reduce DR by (x)
 -   Radius - spread to Radius hexes
 -   Attribute - DX, ST, DX, IQ, Will, etc for Evade or Resist
--   DifMod - Difficulty Modifier
+-   DifMod - Difficulty Modifier; corresponds to margin of success when the trap was created;
 -   Skill - Skill name Precheck to evade, i.e. Acrobatics
 -   DetectWith - defaults to PER; could be vision, hearing, etc.
 -   Detect Difficulty - defaults to DifMod; use this if detection is harder or easier than evasion/resistance
