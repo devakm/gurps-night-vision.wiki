@@ -22,7 +22,7 @@ One approach I have used with some success is to link several hidden tiles toget
 
 `/:DetectTraps title="AxeTrap" dice=5d adds=2 type=cut armordiv=5 attrib=DX difmod=-4 skill=Acrobatics detectwith=!PER! detectdif=-6 tag=AxeTrap02` 
 
-The success and fail outcomes for DetectTraps will either warn the player about the trap or trigger it. If triggered, depending on the type of trap, the result would be to spawn either EvadeTrap or ResistEffect macros using nearly the same format as DetectTraps:
+The success and fail outcomes for DetectTraps will either warn the player about the trap or trigger it. If triggered, depending on the "title type" of the trap, the result would be to spawn either EvadeTrap or ResistEffect macros using nearly the same format as DetectTraps:
 
 - `/:EvadeTrap title="${title}" dice=${dice} adds=${adds} type=${type} armordiv=${armorDivisor} attrib=${attribName} difmod=${difMod} skill=${skillName}`
 - `/:ResistEffect title="${title}" dice=${dice} adds=${adds} type=${type} rsize=${radius} attrib=${attribName} difmod=${difMod}`
