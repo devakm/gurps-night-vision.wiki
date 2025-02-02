@@ -6,7 +6,7 @@ This simple approach works of course, but is less than ideal for GURPS since it 
 
 One approach I have used with some success is to link several hidden tiles together using a standardized Tagger naming scheme. The first is a detection zone that runs a DetectTraps macro with definable arguments so that many different trap configurations can be handled. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message:
 
-Usage: /:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> traptag=<trapTag>
+`Usage: /:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> traptag=<trapTag>`
 -   Title - name to display on dialog
 -   Dice - dice of damage per energy point; may be a fraction
 -   Adds - modifier to each die of damage, zero if none
