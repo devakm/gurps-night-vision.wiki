@@ -4,7 +4,7 @@ Monk's Active Tile Triggers (MATT) makes it possible to handle many traps in Fou
 
 This simple approach works of course, but is less than ideal for GURPS since it bypasses any normal perception checks and evasion. Ideally, you want to give the hapless adventurer a chance to detect the trap before it gets triggered, and evade it if they failed to detect it.
 
-One approach I have used with some success is to link several hidden tiles together using a standardized tagger naming scheme. The first is a detection zone that runs a DetectTraps macro with definable arguments so that many different trap configurations can be handled. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message:
+One approach I have used with some success is to link several hidden tiles together using a standardized Tagger naming scheme. The first is a detection zone that runs a DetectTraps macro with definable arguments so that many different trap configurations can be handled. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message:
 
 Usage: /:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> traptag=<trapTag>
 -   Title - name to display on dialog
