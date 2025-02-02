@@ -11,8 +11,8 @@ One approach I have used with some success is to link several hidden tiles toget
 -   Dice - dice of damage per energy point; may be a fraction
 -   Adds - modifier to each die of damage, zero if none
 -   Type - Damage type (cr, cut, burn, etc...)
--   Divisor - Reduce DR by (x) or spread to Radius hexes
--   Radius - Reduce DR by (x) or spread to Radius hexes
+-   Divisor - Reduce DR by (x)
+-   Radius - spread to Radius hexes
 -   Attribute - DX, ST, DX, IQ, Will, etc for Evade or Resist
 -   DifMod - Difficulty Modifier
 -   Skill - Skill name Precheck to evade, i.e. Acrobatics
