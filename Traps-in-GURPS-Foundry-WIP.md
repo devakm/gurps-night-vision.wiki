@@ -10,7 +10,9 @@ The first is a Detection Zone that runs a DetectTraps macro. This works similar 
 
 If detection is successful as they enter this zone, the player gets a warning and nothing else happens. 
 
-If detection fails, then DetectTraps calls EvadeTrap or ResistEffect along with a Sequencer animation of the trap effect and the Tagger name of the next tile to trigger: the Activation Zone. This tile shares a description of the trap effects, which you can easily tailor in the tile Trigger for the current scene. 
+If detection fails, then DetectTraps calls EvadeTrap or ResistEffect along with a Sequencer animation of the trap effect and the Tagger name of the next tile to trigger: the Activation Zone. This tile shares a description of the trap effects, which you can easily tailor in the tile Trigger for the current scene. The Activation Zone MATT would be something like:
+
+![image](https://github.com/user-attachments/assets/0192c9ea-26c4-433a-8dd0-4430c21f7dec)
 
 The format is:
 `Usage: /:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> traptag=<trapTag>`
