@@ -4,8 +4,15 @@ Monk's Active Tile Triggers (MATT) makes it possible to handle many traps in Fou
 
 This simple approach works of course, but is less than ideal for GURPS since it bypasses any normal perception checks and evasion. Ideally, you want to give the hapless adventurer a chance to detect the trap before it gets triggered, and evade it if they failed to detect it.
 
-One approach I have used with some success is to link several hidden tiles together using a standardized Tagger naming scheme. The first is a detection zone that runs a DetectTraps macro with definable arguments so that many different trap configurations can be handled. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message:
+One approach I have used with some success is to link several hidden "zone" tiles together using MATT and a basic Tagger naming scheme for the tiles. 
 
+The first is a Detection Zone that runs a DetectTraps macro. This works similar to the classic SpellDamage macro for GGA and is triggered by a MATT Chat Message containing GURPS-style trap details so that many different trap configurations can be handled. 
+
+If detection is successful as they enter this zone, the player gets a warning and nothing else happens. 
+
+If detection fails, then DetectTraps calls EvadeTrap or ResistEffect along with a Sequencer animation of the trap effect and the Tagger name of the next tile to trigger: the Activation Zone. This tile shares a description of the trap effects, which you can easily tailor in the tile Trigger for the current scene. 
+
+The format is:
 `Usage: /:DetectTraps title="<title>"" dice=<dice> adds=<adds> type=<type> armordiv=<divisor> rsize=<rsize> attrib=<attribute> difmod=<difficulty> skill=<skill> detectwith=<detectWith> detectdif=<detectDif> traptag=<trapTag>`
 -   Title - name to display on dialog; usually the type of trap, such as "Spike Trap", "Caltrops", "Pitfall Trap", "Poison Gas", "YellowMold", "AlchemistFire", etc.
 -   Dice - dice of damage per energy point; may be a fraction
