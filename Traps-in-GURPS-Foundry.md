@@ -1,0 +1,1 @@
+See [Traps for GURPS Game Aid](https://github.com/devakm/gurps-traps)
