@@ -10,7 +10,7 @@ The effective dim illumination radius of all light sources is extended for a sel
 
 In GURPS, **Night Vision** does not let you see in complete darkness, it just makes light sources illuminate a larger area. 
 
-I recommend setting the token Vision Range of all tokens whose vision is affected by light sources to 1 grid unit. Otherwise, Night Vision becomes largely meaningless. However, feel free to use whatever settings you prefer. GURPS is all about playing the way you like to play.
+I recommend setting the token Vision Range of all tokens whose vision is affected by light sources to 0 or 1 grid units. Otherwise, Night Vision becomes largely meaningless. However, feel free to use whatever settings you prefer. GURPS is all about playing the way you like to play.
 
 ## Examples
 
